@@ -57,7 +57,7 @@ static int ib_parse_set_draw_state(struct kgsl_device *device,
 	struct kgsl_process_private *process,
 	struct adreno_ib_object_list *ib_obj_list,
 	struct ib_parser_variables *ib_parse_vars,
-	int ib_level);
+        int ib_level);
 
 static int ib_parse_type7_set_draw_state(struct kgsl_device *device,
 	unsigned int *ptr,
@@ -407,7 +407,7 @@ static int ib_parse_draw_indx(struct kgsl_device *device, unsigned int *pkt,
 	struct kgsl_process_private *process,
 	struct adreno_ib_object_list *ib_obj_list,
 	struct ib_parser_variables *ib_parse_vars,
-	int ib_level)
+        int ib_level)
 {
 	int ret = 0;
 	int i;
@@ -517,7 +517,7 @@ static int ib_parse_type3(struct kgsl_device *device, unsigned int *ptr,
 	struct kgsl_process_private *process,
 	struct adreno_ib_object_list *ib_obj_list,
 	struct ib_parser_variables *ib_parse_vars,
-	int ib_level)
+        int ib_level)
 {
 	int opcode = cp_type3_opcode(*ptr);
 
@@ -702,7 +702,7 @@ static int ib_parse_type7_set_draw_state(struct kgsl_device *device,
 			ret = adreno_ib_find_objs(device, process,
 				gpuaddr, (ptr[i] & 0x0000FFFF),
 				0, SNAPSHOT_GPU_OBJECT_IB,
-					ib_obj_list, ib_level + 1);
+				ib_obj_list, ib_level + 1);
 			if (ret)
 				break;
 		}
@@ -715,7 +715,7 @@ static int ib_parse_set_draw_state(struct kgsl_device *device,
 	struct kgsl_process_private *process,
 	struct adreno_ib_object_list *ib_obj_list,
 	struct ib_parser_variables *ib_parse_vars,
-	int ib_level)
+        int ib_level)
 {
 	int size = type0_pkt_size(*ptr);
 	int i;

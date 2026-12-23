@@ -890,11 +890,6 @@ void kgsl_free_pages(struct kgsl_memdesc *memdesc)
 	}
 }
 
-static void kgsl_free_page(struct page *p)
-{
-	put_page(p);
-}
-
 static int kgsl_memdesc_file_setup(struct kgsl_memdesc *memdesc, uint64_t size)
 {
 	int ret;
